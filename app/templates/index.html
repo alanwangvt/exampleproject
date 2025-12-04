@@ -1,0 +1,84 @@
+{% extends "layouts/base.html" %}
+
+{% block title %} My Store - Home {% endblock title %} 
+
+<!-- Specific Page CSS goes HERE  -->
+{% block stylesheets %}{% endblock stylesheets %}
+
+{% block content %}
+    <!-- <img src="/static/assets/images/1.jpg" alt=""> -->
+    <!-- Hero Section-->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="mb-4">
+                        <span class="section-heading-upper">Fresh Coffee</span>
+                        <span class="section-heading-lower">Worth Drinking</span>
+                    </h1>
+                    <p class="lead mb-4">Every cup of our quality artisan coffee starts with locally sourced, hand picked ingredients. Once you try it, our coffee will be a blissful addition to your everyday morning routine - we guarantee it!</p>
+                    <a class="btn btn-primary btn-lg" href="products.html">Visit Us Today!</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section-->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-9 mx-auto">
+                    <div class="intro-text text-center">
+                        <h2 class="mb-4">
+                            <span class="section-heading-upper">Our Promise</span>
+                            <span class="section-heading-lower">To You</span>
+                        </h2>
+                        <p class="mb-0">When you walk into our shop to start your day, we are dedicated to providing you with friendly service, a welcoming atmosphere, and above all else, excellent products made with the highest quality ingredients. If you are not satisfied, please let us know and we will do whatever we can to make things right!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Products-->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <span class="section-heading-upper">Featured</span>
+                <span class="section-heading-lower">Products</span>
+            </h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-item h-100 shadow-sm">
+                        <img class="card-img-top" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600" alt="Espresso">
+                        <div class="card-body">
+                            <h5 class="card-title">Premium Espresso</h5>
+                            <p class="card-text">Rich and bold espresso blend, perfect for starting your day.</p>
+                            <h6 class="text-primary">$12.99</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-item h-100 shadow-sm">
+                        <img class="card-img-top" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600" alt="Cappuccino">
+                        <div class="card-body">
+                            <h5 class="card-title">Classic Cappuccino</h5>
+                            <p class="card-text">Smooth and creamy, made with fresh steamed milk.</p>
+                            <h6 class="text-primary">$9.99</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-item h-100 shadow-sm">
+                        <img class="card-img-top" src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=600" alt="Latte">
+                        <div class="card-body">
+                            <h5 class="card-title">Artisan Latte</h5>
+                            <p class="card-text">Hand-crafted latte with beautiful latte art on top.</p>
+                            <h6 class="text-primary">$10.99</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock content %}
